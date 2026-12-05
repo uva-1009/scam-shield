@@ -1,0 +1,6 @@
+{
+  "name": "Ah Ma Fights Back",
+  "description": "Protects elderly people in Singapore from phone scams with live call monitoring, an AI Decoy Auntie trap that wastes scammers' time and collects evidence, and an instant Singapore police report draft.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

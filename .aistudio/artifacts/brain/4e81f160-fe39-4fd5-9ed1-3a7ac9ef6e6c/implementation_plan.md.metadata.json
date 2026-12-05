@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for transforming Scam Shield into a one-device Call Screener where the laptop acts as Ah Ma's phone, Gemini screens incoming calls out loud with a dedicated assistant voice, puts genuine callers through to a green ringing/connected screen, or automatically hands scammers over to Decoy Auntie in a split-screen trap view.",
+  "updatedAt": "2026-12-05T04:35:19.284516951Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
